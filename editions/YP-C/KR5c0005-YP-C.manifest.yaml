@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0005/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5c0005/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上說南斗六司延壽度人妙經
+  date: '2015-08-29 00:16:34.400490'
+  source:
+    repository: kanripo
+    path: KR5c0005
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0005_000-YP-C.yaml, hash: 'sha256:b2e5dc4534f6ee4e56b07d5061bcb423af26dd733cdcd253ccb330db0aa2f507'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0005_000-YP-C.markers.yaml, hash: 'sha256:e692428fd68e8c4abed95bc475f22355b689c955f5fac0fc1056512dfe876604'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0005_YP-C_08douji-02-0009a
+    span:
+    - body
+    - 0
+    - 675
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:e6959261df1fe4348d57591a5e1e4af0e5895269edc8ae900317f66b899264c1
