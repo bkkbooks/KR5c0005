@@ -69,6 +69,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR5c0005_HFL_000-001b02}
   - {type: indent, offset: 0, content: 　, id: KR5c0005_krp_000-bkkind1}
   - {type: punctuation, offset: 0, content: (, id: KR5c0005_krp_000-bkkpn1}
+  - {type: voice, offset: 0, length: 29, name: note, id: n1}
   - {type: substitution, offset: 7, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
   - {type: substitution, offset: 16, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
   - {type: substitution, offset: 22, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
@@ -1117,6 +1118,7 @@ markers:
   - {type: variant, offset: 1847, length: 1, content: 可, CK-KZ: 香花淨水}
   - {type: variant, offset: 1847, length: 1, content: 可, CK-KZ-jye: 香花淨水}
   - {type: variant, offset: 1847, length: 1, content: 可, YP-C: 香花淨水}
+  - {type: voice, offset: 1847, length: 18, name: note, id: n2}
   - {type: punctuation, offset: 1851, content: /, id: KR5c0005_krp_000-bkkpn4}
   - {type: punctuation, offset: 1855, content: ), id: KR5c0005_krp_000-bkkpn5}
   - {type: 'kr:newline', offset: 1855, content: '
@@ -1209,4 +1211,4 @@ markers:
 
       ', id: KR5c0005_krp_000-bkkkrnewl187}
   back: []
-hash: sha256:c7919034b59f55ad9ef849d622d6607c42b9e6fc5f8a5e324ae43a2dce478e75
+hash: sha256:95086b06cf8879dc751fd966483ec1c706684bad7eba0d87518777953a2e497f
